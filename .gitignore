@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+env/
+
+# Dataset / model files
+dataset/
+final_theft_model/
+theft_model_output/
+Resources/
+
+# Visual Studio / IDE
+.vs/
+bin/
+obj/
+*.user
+*.suo
